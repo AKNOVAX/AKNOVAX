@@ -94,7 +94,7 @@ The fix is committed. Send it to GitHub before the city reboots.
 
 **You saved Brivam City!** Rank: `ROOT`
 
-⭐ If you enjoyed the mission, leave a star.
+⭐ If you enjoyed the mission, follow [@AKNOVAX](https://github.com/AKNOVAX).
 
 </details>
 <details>
