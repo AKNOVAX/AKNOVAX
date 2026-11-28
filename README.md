@@ -14,8 +14,6 @@ Hi, I'm **Brivam**. I'm in the 2nd year of the preparatory cycle in Computer Sci
 | Quest | Mission | Stack | Status |
 |---|---|---|---|
 | **ocsh** | A mini-shell, built as a team project | C · Linux | 🟡 In progress |
-| **Moodesk** | Themed wallpaper app | Windows | 🟡 In progress |
-| **RevApp** | Weekly course review app | Personal | ⚪ Planned |
 
 <p align="center"><img src="./h-arcade.svg" width="100%" alt="Arcade"></p>
 <p align="center"><img src="./arcade.svg" width="100%" alt="Bug Invaders"></p>
