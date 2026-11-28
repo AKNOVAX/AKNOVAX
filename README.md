@@ -11,9 +11,7 @@ Hi, I'm **Brivam**. I'm in the 2nd year of the preparatory cycle in Computer Sci
 
 <p align="center"><img src="./h-quests.svg" width="100%" alt="Quest log"></p>
 
-| Quest | Mission | Stack | Status |
-|---|---|---|---|
-| **ocsh** | A mini-shell, built as a team project | C · Linux | 🟡 In progress |
+<p align="center"><img src="./quests.svg" width="100%" alt="ocsh: a mini-shell in C on Linux, team project, in progress"></p>
 
 <p align="center"><img src="./h-arcade.svg" width="100%" alt="Arcade"></p>
 <p align="center"><img src="./arcade.svg" width="100%" alt="Bug Invaders"></p>
